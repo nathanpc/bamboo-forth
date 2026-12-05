@@ -1,6 +1,7 @@
 /**
  * forth.c
- * A simple Forth implementation with a focus on mathematical calculation.
+ * A simple concatenative language, similar to Forth, with a focus on
+ * mathematical calculation.
  *
  * @author Nathan Campos <hi@nathancampos.me>
  */

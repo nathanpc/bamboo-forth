@@ -1,6 +1,8 @@
 # Bamboo Forth
 
-A simple Forth implementation with a focus on mathematical calculation.
+A simple [concatenative language](https://en.wikipedia.org/wiki/Concatenative_programming_language),
+similar to [Forth](https://www.forth.org/), with a focus on mathematical
+calculation.
 
 ## License
 

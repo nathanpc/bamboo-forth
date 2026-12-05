@@ -3,7 +3,7 @@ PLATFORM := $(shell uname -s)
 
 # Paths
 BUILDDIR := build
-SOURCES  := forth/forth.c forth/stack.c
+SOURCES  := forth/forth.c forth/stack.c utils/strutils.c
 OBJECTS  := $(patsubst %.c, $(BUILDDIR)/%.o, $(SOURCES))
 TARGETS  := $(OBJECTS) $(BUILDDIR)/bamboo
 
@@ -28,7 +28,7 @@ CFLAGS  = -Wall -Wno-psabi --std=gnu89
 all: compile
 
 $(BUILDDIR)/stamp:
-	$(MKDIR) $(@D) $(@D)/forth $(@D)/repl
+	$(MKDIR) $(@D) $(@D)/forth $(@D)/repl $(@D)/utils
 	$(TOUCH) $@
 
 $(BUILDDIR)/%.o: %.c

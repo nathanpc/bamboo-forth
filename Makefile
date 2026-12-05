@@ -23,7 +23,7 @@ endif
 # Flags
 CFLAGS  = -Wall -Wno-psabi --std=gnu89
 
-.PHONY: all compile run debug memcheck clean
+.PHONY: all compile run debug memcheck compiledb clean
 
 all: compile
 
@@ -47,6 +47,9 @@ debug: compile
 
 memcheck: CFLAGS += -g3 -D_DEBUG -DMEMCHECK
 memcheck: compile
+
+compiledb: clean
+	compiledb -n make compile
 
 clean:
 	$(RM) -r $(BUILDDIR)

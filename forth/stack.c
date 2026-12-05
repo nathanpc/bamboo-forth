@@ -148,7 +148,7 @@ cell_t* stack_pop(void) {
  *
  * @param cell Cell object to have its value printed out.
  */
-void cell_print(cell_t* cell) {
+void cell_print(const cell_t* cell) {
 	switch (cell->type) {
 	case CELL_TYPE_INVALID:
 		printf("INVALID %p", cell->value);
@@ -182,5 +182,6 @@ void stack_dump(void) {
 
 		/* Go to the next cell. */
 		cell = cell->next;
+		i++;
 	} while (cell != NULL);
 }

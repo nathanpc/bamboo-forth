@@ -5,8 +5,8 @@
  * @author Nathan Campos <hi@nathancampos.me>
  */
 
-#ifndef BAMBOO_STACK_H
-#define BAMBOO_STACK_H
+#ifndef BAMBOO_FORTH_STACK_H
+#define BAMBOO_FORTH_STACK_H
 
 /**
  * Casts a cell's value to a specific type.
@@ -58,7 +58,7 @@ void stack_destroy(void);
 cell_t* cell_create(cell_type_t type, void* value, cell_t* next);
 cell_t* cell_create_num(fnum_t value);
 void cell_free(cell_t* cell);
-void cell_print(cell_t* cell);
+void cell_print(const cell_t* cell);
 
 /* Stack operations. */
 void stack_push(cell_t* cell);
@@ -67,4 +67,4 @@ cell_t* stack_pop(void);
 /* Debugging */
 void stack_dump(void);
 
-#endif /* BAMBOO_STACK_H */
+#endif /* BAMBOO_FORTH_STACK_H */

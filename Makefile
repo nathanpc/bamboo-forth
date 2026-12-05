@@ -3,7 +3,8 @@ PLATFORM := $(shell uname -s)
 
 # Paths
 BUILDDIR := build
-SOURCES  := forth/forth.c forth/stack.c utils/strutils.c
+SOURCES  := forth/forth.c forth/builtins.c forth/dict.c forth/stack.c \
+			utils/strutils.c
 OBJECTS  := $(patsubst %.c, $(BUILDDIR)/%.o, $(SOURCES))
 TARGETS  := $(OBJECTS) $(BUILDDIR)/bamboo
 

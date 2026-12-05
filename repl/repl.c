@@ -27,6 +27,9 @@ int main(int argc, char **argv) {
 	stack_push(cell_create_num(1000));
 	stack_dump();
 	printf("\n");
+	word_exec(dict_find("+"));
+	stack_dump();
+	printf("\n");
 
 	/* Destroy the Forth machine. */
 	forth_destroy();

@@ -10,6 +10,7 @@
 #define BAMBOO_FORTH_H
 
 #include "stack.h"
+#include "dict.h"
 
 /* Initialization and destruction. */
 void forth_init(void);

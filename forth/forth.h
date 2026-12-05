@@ -1,0 +1,17 @@
+/**
+ * forth.h
+ * A simple Forth implementation with a focus on mathematical calculation.
+ *
+ * @author Nathan Campos <hi@nathancampos.me>
+ */
+
+#ifndef BAMBOO_FORTH_H
+#define BAMBOO_FORTH_H
+
+#include "stack.h"
+
+/* Initialization and destruction. */
+void forth_init(void);
+void forth_destroy(void);
+
+#endif /* BAMBOO_FORTH_H */
